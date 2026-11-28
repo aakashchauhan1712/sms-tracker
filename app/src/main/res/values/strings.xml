@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS Tracker</string>
+    <string name="refresh">Refresh</string>
+    <string name="message_count">Messages: %1$d</string>
+    <string name="permission_required">SMS permission is required to view messages.</string>
+</resources>
